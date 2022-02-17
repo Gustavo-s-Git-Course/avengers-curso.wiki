@@ -2,4 +2,4 @@
 
 Template de WSQ
 
-### Para mayor información, escriba aquí
+### Para mayor información, [Escríbame aquí](Contact)
